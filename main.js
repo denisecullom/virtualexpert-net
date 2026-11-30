@@ -37,7 +37,7 @@ var SETTINGS = {
   analytics: 'G-MSFM4M96VB',
   // Meta (Facebook/Instagram) pixel ID, digits only, from Events Manager. Empty = off.
   // When set: PageView on every page, Lead on free-download signups, Purchase on /thanks pages.
-  metaPixel: ''
+  metaPixel: '2901308730243014'
 };
 // ---------------------------------------------------------------------------
 
