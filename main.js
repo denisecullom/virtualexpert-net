@@ -205,7 +205,11 @@ document.querySelectorAll('[data-buy]').forEach(function (btn) {
   hasCheckout = true;
   btn.addEventListener('click', function () {
     var item = PRODUCTS[btn.getAttribute('data-buy')];
-    track('begin_checkout', { value: item.price, currency: 'USD', items: [item] });
+    var params = { value: item.price, currency: 'USD', items: [item] };
+    // data-thanks-upsell marks offers on thank-you pages, so GA4 can report upsell clicks.
+    if (btn.hasAttribute('data-thanks-upsell')) params.upsell_from = window.location.pathname;
+    track('begin_checkout', params);
+    fbTrack('InitiateCheckout', { value: item.price, currency: 'USD', content_ids: [item.item_id] });
   });
 });
 if (useLemon) {
