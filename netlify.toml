@@ -46,6 +46,12 @@
   [headers.values]
     X-Robots-Tag = "noindex"
 
+# Kit buyer tools (linked from the kit thank-you pages)
+[[headers]]
+  for = "/kit-*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
 [[headers]]
   for = "/files/*"
   [headers.values]

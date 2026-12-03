@@ -303,6 +303,7 @@ var FORMS = {
   'ai-va-guide': 'email_signup',
   'ai-workforce': 'email_signup',
   'free-prompts': 'email_signup',
+  'business-profile': 'email_signup', // free Client Prompt Builder unlock
   'launch-list': 'email_signup',
   scorecard: 'email_signup',
   'va-request': 'hire_request',          // a company asking for a VA
