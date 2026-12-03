@@ -16,7 +16,8 @@ var GROUPS = {
   'ai-va-guide': 'AI-Ready VA Guide',        // starts the welcome sequence
   'scorecard': 'Pipeline Scorecard',
   'ai-workforce': 'AI Workforce Blueprint',
-  'free-prompts': 'Free Client Prompts'
+  'free-prompts': 'Free Client Prompts',
+  'business-profile': 'Client Prompt Builder'  // free /client-prompt-builder unlock
 };
 
 // The launch-list form is shared by several pages; the "product" field says which.

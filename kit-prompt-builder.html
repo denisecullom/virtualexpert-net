@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prompt Builder for kit buyers | VirtualExpert.net</title>
+  <meta name="description" content="Fill in a client questionnaire once and get ready-to-paste Claude prompts and project setups for every client kit.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=8">
+  <link rel="stylesheet" href="/free-tools.css?v=1">
+  <link rel="stylesheet" href="/kit-tools.css?v=1">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="logo">VirtualExpert<span>.net</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="/kits">VA Kits</a>
+        <a href="/va-course">VA Course</a>
+        <a href="/membership">AI VA Lab</a>
+        <a href="/blog">Articles</a>
+        <a href="/free-tools">Free tools</a>
+        <a href="/ai-implementation">For businesses</a>
+        <a href="/ai-va-guide" class="btn btn-primary btn-sm">Free VA guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="ft-hero">
+      <div class="container">
+        <p class="eyebrow"><a href="/kit-tools" style="color:inherit;text-decoration:none">Kit buyer tools</a> · Prompt Builder</p>
+        <h1>Every kit, set up for <em>your</em> client in minutes.</h1>
+        <p class="lead">Answer a short questionnaire about the client's business. Then pick any agent or prompt from the six kits and get the Claude project setup, the scheduled task and the prompts, filled in and ready to paste. Bookmark this page.</p>
+        <noscript><p class="form-msg form-error">This tool needs JavaScript. Please turn it on to use it.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section tight" style="padding-top:8px">
+      <div class="container ft-tool">
+        <div class="ft-panel">
+          <p class="kt-step">Step 1</p>
+          <h2>Tell it about the client</h2>
+          <p class="ft-hint">Answer once per client. Your answers are saved in this browser only and fill in every prompt. Nothing is sent anywhere.</p>
+          <div id="kp-root"></div>
+        </div>
+        <div class="ft-panel ft-out">
+          <h2>The business profile</h2>
+          <p class="ft-hint">Paste this into the <b>project instructions</b> of every Claude project you set up for this client (Projects → your project → Instructions), or upload it as a file. It tells Claude who the client is, how they sound and what it must never do.</p>
+          <div id="pb-profile-box">
+            <pre class="ft-prompt" id="pb-profile"></pre>
+            <div class="pb-actions">
+              <button type="button" class="btn btn-light btn-sm" id="pb-profile-copy">Copy profile</button>
+              <button type="button" class="btn btn-light btn-sm" id="pb-profile-download">Download business-profile.md</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section tight">
+      <div class="container ft-tool">
+        <div class="ft-panel">
+          <p class="kt-step">Step 2</p>
+          <h2>Pick the job</h2>
+          <p class="ft-hint">Every agent and prompt from the six kits, plus CEO reports. Your answers to each one are saved too.</p>
+          <div class="ft-fields">
+            <label class="ft-field">Kit
+              <select id="pb-kit"></select>
+            </label>
+            <label class="ft-field">Prompt or agent
+              <select id="pb-task"></select>
+            </label>
+            <div class="ft-fields" id="pb-fields"></div>
+          </div>
+        </div>
+        <div class="ft-panel ft-out" aria-live="polite">
+          <span class="pb-type" id="pb-type"></span>
+          <h2>Ready to paste</h2>
+          <p class="ft-hint">Copy each part into Claude in order. Anything in [brackets] still needs your input.</p>
+          <div id="pb-output"></div>
+          <div class="pb-actions">
+            <button type="button" class="btn btn-light btn-sm" id="pb-copy-all">Copy everything</button>
+            <button type="button" class="btn btn-light btn-sm" id="pb-download">Download as a file</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section alt">
+      <div class="container narrow center">
+        <h2>Next: build the client a CEO dashboard</h2>
+        <p class="section-lead">Pick their key numbers, download a ready-made dashboard sheet, and get the Claude prompts that write their weekly report from it.</p>
+        <a class="btn btn-primary" href="/kit-ceo-dashboard">Open the CEO Dashboard Builder</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="/" class="logo">VirtualExpert<span>.net</span></a>
+      <div class="footer-links">
+        <a href="/blog">Articles</a>
+        <a href="/ai-va-guide">Free VA guide</a>
+        <a href="/scorecard">Pipeline scorecard</a>
+        <a href="/free-tools">Free AI tools</a>
+        <a href="/free-prompts">Free prompts</a>
+        <a href="/ai-workforce">AI workforce guide</a>
+        <a href="/guide">Playbook + Kit</a>
+        <a href="/agents">AI Agents</a>
+        <a href="/va-course">VA Course</a>
+        <a href="/kits">VA client kits</a>
+        <a href="/membership">AI VA Lab</a>
+        <a href="/tools">AI tools</a>
+        <a href="/ai-implementation">AI for companies</a>
+        <a href="/hire-a-va">Hire an AI-trained VA</a>
+        <a href="/become-a-va">Join the VA network</a>
+        <a href="/consulting">Consulting</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/refunds">Refunds</a>
+        <a href="/terms">Terms</a>
+      </div>
+      <span>&copy; <span class="year"></span> VirtualExpert.net</span>
+    </div>
+  </footer>
+
+  <script src="/main.js?v=16"></script>
+  <script src="/kit-profile.js?v=1"></script>
+  <script src="/kit-prompt-builder.js?v=1"></script>
+</body>
+</html>
