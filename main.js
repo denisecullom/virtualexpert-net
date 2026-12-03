@@ -10,15 +10,17 @@ var SETTINGS = {
     guide: 'https://buy.stripe.com/4gMaEX2Fg084ei2dU387K00',   // The AI Client Playbook + Kit, $29
     agents: 'https://buy.stripe.com/4gM00jcfQbQM4Hs17h87K03',  // 20 AI Agents That Pay for Themselves, $49
     bundle: 'https://buy.stripe.com/eVq5kDgw6aMI1vgdU387K02',  // All three, $59
-    // Done-for-you client kits for VAs ($49 each, all four $99).
+    // Done-for-you client kits for VAs ($49 each, all six $99).
     kit_inbox: 'https://buy.stripe.com/aFa5kDenY2gc4Hsg2b87K0d',    // Inbox & Calendar Kit, $49
     kit_social: 'https://buy.stripe.com/5kQ5kDdjU2gc7TE6rB87K0e',   // Social Content Kit, $49
     kit_books: 'https://buy.stripe.com/eVq14ncfQ3kgfm65nx87K0f',    // Bookkeeping Prep Kit, $49
     kit_support: 'https://buy.stripe.com/fZufZhcfQ2gcei203d87K0g',  // Customer Support Kit, $49
-    kits_all: 'https://buy.stripe.com/3cIcN53Jk5soei2bLV87K0h',     // All four kits, $99
+    kit_website: 'https://buy.stripe.com/28EcN50x8dYU1vg03d87K0j',  // Client Website Kit, $49
+    kit_aeo: 'https://buy.stripe.com/28E8wPgw64okei23fp87K0k',      // AEO & SEO Content Kit, $49
+    kits_all: 'https://buy.stripe.com/3cIcN53Jk5soei2bLV87K0h',     // All six kits, $99
     lab: 'https://buy.stripe.com/5kQaEX0x8f2Yb5QeY787K0c',          // AI VA Lab membership, $29/month (Stripe subscription)
     vacourse: 'https://buy.stripe.com/eVq9AT1Bc8EAei217h87K04', // The AI-Ready VA Course, $297
-    vacourse_kits: 'https://buy.stripe.com/aFa9AT5RsdYUc9U9DN87K0i'  // Course + all four kits, $347
+    vacourse_kits: 'https://buy.stripe.com/aFa9AT5RsdYUc9U9DN87K0i'  // Course + all six kits, $347
   },
   // Affiliate links for the /tools page, by tool: claude, chatgpt, fathom, otter,
   // zapier, calcom, notion, asana, canva. Empty = the plain link to the tool's site.
@@ -61,10 +63,12 @@ var PRODUCTS = {
   kit_social: { item_id: 'kit_social', item_name: 'Social Content Client Kit', price: 49, item_category: 'entry' },
   kit_books: { item_id: 'kit_books', item_name: 'Bookkeeping Prep Client Kit', price: 49, item_category: 'entry' },
   kit_support: { item_id: 'kit_support', item_name: 'Customer Support Client Kit', price: 49, item_category: 'entry' },
-  kits_all: { item_id: 'kits_all', item_name: 'All four client kits', price: 99, item_category: 'entry' },
+  kit_website: { item_id: 'kit_website', item_name: 'Client Website Client Kit', price: 49, item_category: 'entry' },
+  kit_aeo: { item_id: 'kit_aeo', item_name: 'AEO & SEO Content Client Kit', price: 49, item_category: 'entry' },
+  kits_all: { item_id: 'kits_all', item_name: 'All six client kits', price: 99, item_category: 'entry' },
   lab: { item_id: 'lab', item_name: 'AI VA Lab membership (monthly)', price: 29, item_category: 'upgrade' },
   vacourse: { item_id: 'vacourse', item_name: 'The AI-Ready VA Course', price: 297, item_category: 'upgrade' },
-  vacourse_kits: { item_id: 'vacourse_kits', item_name: 'The AI-Ready VA Course + all four client kits', price: 347, item_category: 'upgrade' },
+  vacourse_kits: { item_id: 'vacourse_kits', item_name: 'The AI-Ready VA Course + all six client kits', price: 347, item_category: 'upgrade' },
   // Retired: the Kit is now part of the guide. Kept so /thanks/kit still records old-link purchases.
   templates: { item_id: 'templates', item_name: 'The AI Client Kit', price: 49, item_category: 'entry' },
   // VA network: one-time fees paid through Stripe links Denise emails after a hire / an approval
@@ -136,7 +140,7 @@ if (SETTINGS.metaPixel) {
 var PRODUCT_PAGES = {
   guide: ['guide', 'bundle'],
   agents: ['agents', 'bundle'],
-  kits: ['kit_inbox', 'kit_social', 'kit_books', 'kit_support', 'kits_all'],
+  kits: ['kit_inbox', 'kit_social', 'kit_books', 'kit_support', 'kit_website', 'kit_aeo', 'kits_all'],
   'va-course': ['vacourse'],
   membership: ['lab']
 };
@@ -151,7 +155,7 @@ if (productPage && PRODUCT_PAGES[productPage[1]]) {
 var THANKS = {
   playbook: 'guide', agents: 'agents', kit: 'templates', bundle: 'bundle',
   'kit-inbox': 'kit_inbox', 'kit-social': 'kit_social', 'kit-books': 'kit_books',
-  'kit-support': 'kit_support', kits: 'kits_all', lab: 'lab', 'va-course': 'vacourse',
+  'kit-support': 'kit_support', 'kit-website': 'kit_website', 'kit-aeo': 'kit_aeo', kits: 'kits_all', lab: 'lab', 'va-course': 'vacourse',
   'va-course-kits': 'vacourse_kits', placement: 'placement', 'va-listing': 'va_listing',
   'quick-start': 'quickstart'
 };
