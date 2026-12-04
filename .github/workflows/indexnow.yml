@@ -1,0 +1,19 @@
+name: Notify search engines (IndexNow)
+# After each push, waits for Netlify to publish, then sends every URL in the
+# live sitemap to IndexNow (Bing, Yandex, Seznam, Naver, Yep).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for Netlify to publish
+        run: sleep 150
+      - name: Submit live sitemap URLs to IndexNow
+        run: |
+          curl -fsSL https://virtualexpert.net/sitemap.xml -o sitemap.xml
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | head -10000 | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          BODY=$(printf '{"host":"virtualexpert.net","key":"%s","keyLocation":"https://virtualexpert.net/%s.txt","urlList":%s}' "ee9409f33ec04a1d560920cea87ce65a" "ee9409f33ec04a1d560920cea87ce65a" "$URLS")
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
