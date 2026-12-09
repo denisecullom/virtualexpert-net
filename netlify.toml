@@ -58,7 +58,8 @@
     X-Robots-Tag = "noindex"
 
 # Serverless functions (netlify/functions/submission-created.js sends
-# free-guide signups to MailerLite after each form submission)
+# free-guide signups to MailerLite after each form submission; stripe-webhook.js
+# sends abandoned checkouts to MailerLite's "Abandoned Checkout" reminder emails)
 [functions]
   directory = "netlify/functions"
 
