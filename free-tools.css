@@ -7,9 +7,9 @@
 .ft-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 28px; }
 .ft-panel h2 { font-size: 1.5rem; margin-bottom: 6px; }
 .ft-panel .ft-hint { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
-.ft-out { position: sticky; top: 96px; background: var(--ink); color: #fbeff5; border-color: var(--ink); }
+.ft-out { position: sticky; top: 96px; background: var(--ink); color: #f4f6fa; border-color: var(--ink); }
 .ft-out h2 { color: #fff; }
-.ft-out .ft-hint { color: #e8cfdc; }
+.ft-out .ft-hint { color: #d3dae6; }
 
 .ft-fields { display: grid; gap: 18px; }
 .ft-field { display: grid; gap: 6px; font-size: 0.93rem; font-weight: 500; }
@@ -26,14 +26,14 @@
 .ft-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 
 .ft-big { font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 3.4rem); font-weight: 600; line-height: 1; color: #fff; }
-.ft-big small { font-family: var(--sans); font-size: 1rem; font-weight: 400; color: #e8cfdc; }
+.ft-big small { font-family: var(--sans); font-size: 1rem; font-weight: 400; color: #d3dae6; }
 .ft-label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #a9cdf2; margin: 22px 0 6px; }
 .ft-label:first-of-type { margin-top: 10px; }
 .ft-rows { display: grid; gap: 8px; margin-top: 18px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 16px; font-size: 0.95rem; }
-.ft-rows div { display: flex; justify-content: space-between; gap: 16px; color: #e8cfdc; }
+.ft-rows div { display: flex; justify-content: space-between; gap: 16px; color: #d3dae6; }
 .ft-rows b { color: #fff; font-weight: 600; text-align: right; }
-.ft-note { font-size: 0.88rem; color: #e8cfdc; margin-top: 16px; }
-.ft-copybox { background: rgba(255,255,255,.07); border-radius: 10px; padding: 14px 16px; margin-top: 10px; font-size: 0.95rem; color: #fbeff5; white-space: pre-line; }
+.ft-note { font-size: 0.88rem; color: #d3dae6; margin-top: 16px; }
+.ft-copybox { background: rgba(255,255,255,.07); border-radius: 10px; padding: 14px 16px; margin-top: 10px; font-size: 0.95rem; color: #f4f6fa; white-space: pre-line; }
 .ft-out .btn { margin-top: 14px; }
 
 /* Task list in the hours-saved calculator */
