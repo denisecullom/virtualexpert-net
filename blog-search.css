@@ -1,0 +1,15 @@
+/* Search box on /blog (uses the color variables from styles.css) */
+.blog-search { margin-bottom: 24px; }
+.blog-search-box { position: relative; display: flex; align-items: center; }
+.blog-search-box svg { position: absolute; left: 18px; width: 20px; height: 20px; color: var(--muted); pointer-events: none; }
+.blog-search input[type="search"] {
+  width: 100%; font: inherit; padding: 14px 108px 14px 50px;
+  border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04); -webkit-appearance: none; appearance: none;
+}
+.blog-search input[type="search"]::-webkit-search-cancel-button { display: none; }
+.blog-search input[type="search"]:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.blog-search button[type="reset"] { position: absolute; right: 8px; }
+.blog-search input:placeholder-shown ~ button[type="reset"] { display: none; }
+.blog-search-status { font-size: 0.92rem; color: var(--muted); margin: 10px 4px 0; min-height: 1.4em; }
+.blog-search-empty h2 { font-size: 1.3rem; margin-bottom: 8px; }

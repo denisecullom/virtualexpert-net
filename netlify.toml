@@ -1,11 +1,12 @@
 # Netlify config for virtualexpert.net
 # Plain static site, publish the repo root. The build step adds related-article
 # links and title/description fixes to blog articles (scripts/seo_build.py), then
-# rebuilds sitemap.xml so new pages and blog articles are listed automatically
+# rebuilds sitemap.xml so new pages and blog articles are listed automatically,
+# and rebuilds blog/search-index.json for the search box on /blog
 # (it never blocks a deploy: if it fails, the committed sitemap is used).
 [build]
   publish = "."
-  command = "(python3 scripts/seo_build.py || true) && (python3 scripts/build_sitemap.py || true)"
+  command = "(python3 scripts/seo_build.py || true) && (python3 scripts/build_sitemap.py || true) && (python3 scripts/build_search_index.py || true)"
 
 # Send the www subdomain to the main domain
 [[redirects]]
