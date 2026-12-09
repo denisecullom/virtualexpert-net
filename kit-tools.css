@@ -9,9 +9,9 @@
 .kp-fields { padding: 4px 0 18px; }
 .kp-group { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 10px 0 -6px; }
 .kp-group:first-child { margin-top: 0; }
-.ft-out .kp-group { color: #7dd3c8; }
+.ft-out .kp-group { color: #a9cdf2; }
 
-.pb-type { display: inline-block; font-size: 0.78rem; font-weight: 600; background: rgba(255,255,255,.12); color: #7dd3c8; border-radius: 999px; padding: 3px 10px; margin-bottom: 10px; }
+.pb-type { display: inline-block; font-size: 0.78rem; font-weight: 600; background: rgba(255,255,255,.12); color: #a9cdf2; border-radius: 999px; padding: 3px 10px; margin-bottom: 10px; }
 .pb-sec { margin-top: 18px; }
 .pb-sec:first-child { margin-top: 6px; }
 .pb-sec-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -22,10 +22,10 @@
 .ft-out .btn:disabled { opacity: .45; cursor: not-allowed; }
 .pb-lock { background: rgba(255,255,255,.07); border-radius: 14px; padding: 22px; }
 .pb-lock h3 { color: #fff; font-family: var(--sans); font-size: 1.15rem; }
-.pb-lock p { color: #cfc8bc; }
+.pb-lock p { color: #e8cfdc; }
 .pb-lock .btn { margin-top: 6px; }
 .pb-gate .form { max-width: none; }
-.pb-gate label { color: #f5f1ea; }
+.pb-gate label { color: #fbeff5; }
 
 /* CEO dashboard builder */
 .db-pgroup { margin-bottom: 14px; }
@@ -44,12 +44,12 @@
 .db-grid input, .db-grid select { padding: 8px 10px; font-size: 0.95rem; }
 .db-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin-top: 14px; }
 .db-tile { background: rgba(255,255,255,.07); border-radius: 12px; padding: 14px 16px; }
-.db-tname { font-size: 0.85rem; color: #cfc8bc; margin: 0 0 6px; }
+.db-tname { font-size: 0.85rem; color: #e8cfdc; margin: 0 0 6px; }
 .db-tval { font-family: var(--serif); font-size: 1.8rem; font-weight: 600; color: #fff; margin: 0; line-height: 1.1; }
-.db-tch { font-size: 0.82rem; color: #cfc8bc; margin: 6px 0 0; }
+.db-tch { font-size: 0.82rem; color: #e8cfdc; margin: 6px 0 0; }
 .db-tch.good { color: #86efac; }
 .db-tch.bad { color: #fca5a5; }
-.db-tfoot { font-size: 0.8rem; color: #cfc8bc; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.db-tfoot { font-size: 0.8rem; color: #e8cfdc; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .db-st { border-radius: 999px; padding: 2px 8px; font-weight: 600; font-size: 0.75rem; }
 .db-on-track { background: #dcfce7; color: #166534; }
 .db-watch { background: #fef3c7; color: #92400e; }
