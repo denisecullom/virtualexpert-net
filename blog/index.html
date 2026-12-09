@@ -17,6 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=8">
+  <link rel="stylesheet" href="/blog-search.css?v=1">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -49,6 +50,19 @@
 
     <section class="section alt tight">
       <div class="container narrow">
+        <form class="blog-search" id="blog-search" role="search" action="/blog" method="get" hidden>
+          <label class="sr-only" for="blog-search-input">Search articles</label>
+          <div class="blog-search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="blog-search-input" name="q" placeholder="Search articles, e.g. pricing, LinkedIn, bookkeeping" autocomplete="off" aria-describedby="blog-search-status">
+            <button type="reset" class="btn btn-ghost btn-sm">Clear</button>
+          </div>
+          <p class="blog-search-status" id="blog-search-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="card blog-search-empty" id="blog-search-empty" hidden>
+          <h2>No articles match that yet.</h2>
+          <p>Try a shorter or different word, or <a href="/blog" id="blog-search-clear">see all articles</a>. Looking for something we haven't covered? <a href="/contact">Tell us what to write next</a>.</p>
+        </div>
         <ul class="article-list">
           <li class="card">
             <p class="article-meta">December 6, 2026 &middot; 5 min read</p>
@@ -368,5 +382,6 @@
   </footer>
 
   <script src="/main.js?v=16"></script>
+  <script src="/blog-search.js?v=1"></script>
 </body>
 </html>
