@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=10">
+  <link rel="stylesheet" href="/styles.css?v=11">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -45,22 +45,26 @@
         <div>
           <p class="eyebrow">Free 3-minute scorecard</p>
           <h1>How healthy is your <em>client pipeline</em>?</h1>
-          <p class="lead">Answer 10 quick questions about how you find, reach, follow up with and close clients. You'll get a score out of 100, your three biggest leaks, and what to fix first.</p>
+          <p class="lead">Answer 10 quick questions about how you find, reach, follow up with and close clients. You'll get a score out of 100, your three biggest leaks, and what to fix first. Enter your email at the end to see your results.</p>
           <div class="cta-row">
             <button type="button" class="btn btn-primary" id="sc-start">Start the scorecard</button>
           </div>
           <noscript><p class="form-msg form-error">The scorecard needs JavaScript. Please turn it on, or <a href="/contact?topic=audit">contact me</a> for a pipeline review.</p></noscript>
           <p class="hero-byline">Built by <strong>Denise Cullom</strong>, former COO who led a 50+ person team and grew a company from $5M to $16M at a 35% profit margin, all before AI.</p>
         </div>
-        <div class="card">
-          <h3>What it checks</h3>
-          <ul class="check" style="margin-top:14px">
-            <li><strong>Find:</strong> who you target and where leads come from</li>
-            <li><strong>Reach:</strong> how many conversations you start, and how</li>
-            <li><strong>Follow up:</strong> what happens when nobody replies</li>
-            <li><strong>Close:</strong> calls, proposals and conversion</li>
-            <li><strong>AI and routine:</strong> whether the system runs every week</li>
-          </ul>
+        <div class="card sc-preview" aria-label="Sample results">
+          <p class="eyebrow">Sample results</p>
+          <div class="sc-preview-head">
+            <b>58</b><span>out of 100<br><strong>A pipeline in progress</strong></span>
+          </div>
+          <div class="sc-areas sc-preview-areas">
+            <div class="sc-area"><span class="sc-area-name">Find</span><span class="sc-area-bar"><span style="width:70%"></span></span><b>70%</b></div>
+            <div class="sc-area"><span class="sc-area-name">Reach</span><span class="sc-area-bar"><span style="width:55%"></span></span><b>55%</b></div>
+            <div class="sc-area weakest"><span class="sc-area-name">Follow up</span><span class="sc-area-bar"><span style="width:30%"></span></span><b>30%</b></div>
+            <div class="sc-area"><span class="sc-area-name">Close</span><span class="sc-area-bar"><span style="width:65%"></span></span><b>65%</b></div>
+            <div class="sc-area"><span class="sc-area-name">AI and routine</span><span class="sc-area-bar"><span style="width:60%"></span></span><b>60%</b></div>
+          </div>
+          <p class="sc-preview-leak"><span>Biggest leak:</span> Follow-up stops too soon. Most yeses come after the third touch, so write a 4-step sequence once and put the dates on your calendar.</p>
         </div>
       </div>
     </section>
