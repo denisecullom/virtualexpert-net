@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=10">
-  <link rel="stylesheet" href="/blog-search.css?v=1">
+  <link rel="stylesheet" href="/blog-search.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -57,6 +57,13 @@
             <input type="search" id="blog-search-input" name="q" placeholder="Search articles, e.g. pricing, LinkedIn, bookkeeping" autocomplete="off" aria-describedby="blog-search-status">
             <button type="reset" class="btn btn-ghost btn-sm">Clear</button>
           </div>
+          <div class="topic-chips" id="blog-topics" role="group" aria-label="Filter articles by category">
+            <button type="button" class="chip" data-topic="all" aria-pressed="true">All articles</button>
+            <button type="button" class="chip" data-topic="clients" aria-pressed="false">Get clients</button>
+            <button type="button" class="chip" data-topic="client-work" aria-pressed="false">AI for client tasks</button>
+            <button type="button" class="chip" data-topic="start" aria-pressed="false">Start your VA business</button>
+            <button type="button" class="chip" data-topic="tools" aria-pressed="false">AI tools &amp; automation</button>
+          </div>
           <p class="blog-search-status" id="blog-search-status" role="status" aria-live="polite"></p>
         </form>
         <div class="card blog-search-empty" id="blog-search-empty" hidden>
@@ -64,265 +71,265 @@
           <p>Try a shorter or different word, or <a href="/blog" id="blog-search-clear">see all articles</a>. Looking for something we haven't covered? <a href="/contact">Tell us what to write next</a>.</p>
         </div>
         <ul class="article-list">
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">December 10, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-write-blog-posts-for-clients-that-ai-assistants-quote">How do virtual assistants write blog posts for clients that AI assistants will quote?</a></h2>
             <p>What AEO means, finding the questions customers ask, the answer-first structure, question headings, FAQ and schema, adding the client's real experience, updating posts, and four prompts.</p>
             <a href="/blog/how-to-write-blog-posts-for-clients-that-ai-assistants-quote" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">December 6, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-find-clients-as-an-ai-virtual-assistant">How do you find clients as an AI virtual assistant?</a></h2>
             <p>Your one-sentence offer, the six places to look in order, a before-and-after sample, the free 20-minute review, a weekly outreach number, and three prompts.</p>
             <a href="/blog/how-to-find-clients-as-an-ai-virtual-assistant" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">December 5, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-check-ai-work-before-it-goes-to-a-client">How should virtual assistants check AI work before it goes to a client?</a></h2>
             <p>What AI gets wrong, matching the check to the risk, the five passes, using AI to help check, when to ask the client, the mistakes log, and three prompts.</p>
             <a href="/blog/how-to-check-ai-work-before-it-goes-to-a-client" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">December 4, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-podcast-and-youtube-admin">How do virtual assistants use AI for podcast and YouTube admin?</a></h2>
             <p>The episode checklist, show notes and titles from the transcript, chapters, guest booking and prep, the pre-publish check, packaging the service, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-podcast-and-youtube-admin" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">December 3, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-to-keep-a-clients-crm-up-to-date">How do virtual assistants use AI to keep a client's CRM up to date?</a></h2>
             <p>A CRM rulebook, turning notes and emails into updates, batch cleanup, the weekly follow-up list, the monthly pipeline summary, data care, and three prompts.</p>
             <a href="/blog/how-to-use-ai-to-keep-a-clients-crm-up-to-date" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">December 2, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-to-organize-client-files">How do virtual assistants use AI to organize a client's files?</a></h2>
             <p>Getting the file list, a proposed folder structure, one naming rule, cleanup in batches, archiving instead of deleting, a where-things-live map, keeping it tidy, and three prompts.</p>
             <a href="/blog/how-to-use-ai-to-organize-client-files" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 20, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-to-make-presentations-and-reports-for-clients">How do virtual assistants use AI to make presentations and reports?</a></h2>
             <p>The one message, outlining before designing, drafting from real material, using the client's template, checking every number, reusable monthly reports, and three prompts.</p>
             <a href="/blog/how-to-use-ai-to-make-presentations-and-reports-for-clients" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 19, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-hiring-admin-as-a-virtual-assistant">How do virtual assistants use AI to help clients hire?</a></h2>
             <p>The role brief, writing the job post, organizing applicants, where AI must not decide, scheduling interviews, candidate emails, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-hiring-admin-as-a-virtual-assistant" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 18, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-project-management-as-a-virtual-assistant">How do virtual assistants use AI to manage projects for clients?</a></h2>
             <p>One task list per client, turning notes into tasks, the weekly review, deadline nudges, the one-minute status update, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-project-management-as-a-virtual-assistant" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 17, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-travel-and-event-planning">How do virtual assistants use AI to plan travel and events for clients?</a></h2>
             <p>The traveler profile, the trip or event brief, shortlisting with AI, the one-page itinerary, confirming every detail, event run sheets, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-travel-and-event-planning" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 16, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-to-write-email-newsletters-for-clients">How do virtual assistants use AI to write email newsletters for clients?</a></h2>
             <p>The newsletter brief, gathering material, drafting in the client's voice, the pre-send checklist, reporting results, and three prompts.</p>
             <a href="/blog/how-to-use-ai-to-write-email-newsletters-for-clients" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 13, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-research-as-a-virtual-assistant">How do virtual assistants use AI to do research for clients?</a></h2>
             <p>Clarifying the question, searching with sources, checking what AI tells you, the one-page research brief, recurring research services, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-research-as-a-virtual-assistant" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 12, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-bookkeeping-prep">How do virtual assistants use AI to help with a client's bookkeeping?</a></h2>
             <p>What a VA should and shouldn't do, chasing receipts, suggesting categories, invoice reminders, the month-end summary, keeping financial data safe, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-bookkeeping-prep" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 11, 2026 &middot; 5 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-customer-support">How do virtual assistants use AI to handle a client's customer support?</a></h2>
             <p>Building the FAQ from past emails, the morning sort, drafting replies in the client's voice, what always goes to a person, the feedback report, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-customer-support" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 10, 2026 &middot; 6 min read</p>
             <h2><a href="/blog/how-to-onboard-a-new-client-as-an-ai-virtual-assistant">How should a virtual assistant onboard a new client when using AI?</a></h2>
             <p>The welcome pack, the kickoff call, getting access safely, the client rulebook your AI follows, measuring before you automate, the day-ten quick win, and three prompts.</p>
             <a href="/blog/how-to-onboard-a-new-client-as-an-ai-virtual-assistant" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 9, 2026 &middot; 6 min read</p>
             <h2><a href="/blog/how-to-keep-client-data-safe-when-using-ai">How do virtual assistants keep client data safe when using AI?</a></h2>
             <p>Whose AI account to use, the data that never goes in, access without passwords, a one-page AI data agreement, what to do when something goes wrong, and three prompts.</p>
             <a href="/blog/how-to-keep-client-data-safe-when-using-ai" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 9, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/how-to-start-an-ai-virtual-assistant-business">How do you start an AI virtual assistant business?</a></h2>
             <p>How to start an AI VA business in 90 days: pick a niche, build one offer, sort the paperwork and data rules, find the first clients, and turn one result into the next client.</p>
             <a href="/blog/how-to-start-an-ai-virtual-assistant-business" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 8, 2026 &middot; 6 min read</p>
             <h2><a href="/blog/how-to-show-clients-the-time-ai-saves-them">How do virtual assistants show clients the value of their AI work?</a></h2>
             <p>Why AI work goes invisible, how to set a before baseline, turning hours saved into dollars, the one-page monthly results report, when to raise your rate, and three prompts.</p>
             <a href="/blog/how-to-show-clients-the-time-ai-saves-them" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 8, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/how-much-should-virtual-assistants-charge-for-ai-automation">How much should virtual assistants charge for AI automation?</a></h2>
             <p>Why hourly billing punishes VAs who use AI, how to set a setup fee and a monthly fee, a worked example, three starting packages, and what to say to current clients about the change.</p>
             <a href="/blog/how-much-should-virtual-assistants-charge-for-ai-automation" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 7, 2026 &middot; 6 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-social-media-management">How do virtual assistants use AI to manage a client's social media?</a></h2>
             <p>Why AI social posts sound generic and how to fix it, the one-page voice guide, a monthly plan, turning one piece of content into a week of posts, comment replies, the monthly report, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-social-media-management" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 7, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/ai-services-virtual-assistants-can-sell">What AI services can virtual assistants sell?</a></h2>
             <p>Ten AI services VAs can sell to small businesses, from inbox triage to client onboarding: who buys each one, what it replaces, starting prices, and how to pick and bundle your first.</p>
             <a href="/blog/ai-services-virtual-assistants-can-sell" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 6, 2026 &middot; 6 min read</p>
             <h2><a href="/blog/how-to-write-sops-with-ai">How do virtual assistants use AI to write SOPs for clients?</a></h2>
             <p>Why SOPs matter more once AI is involved, the one-page SOP format, how to record, draft and test an SOP with AI, how to keep them current, and three prompts.</p>
             <a href="/blog/how-to-write-sops-with-ai" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="tools">
             <p class="article-meta">November 6, 2026 &middot; 6 min read</p>
             <h2><a href="/blog/chatgpt-vs-claude-for-virtual-assistants">ChatGPT vs. Claude: which is better for virtual assistants?</a></h2>
             <p>How ChatGPT and Claude compare on the jobs VAs actually do: client emails, long documents, saved instructions, app connections, images and data settings, plus a one-hour test to pick yours.</p>
             <a href="/blog/chatgpt-vs-claude-for-virtual-assistants" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">November 5, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/how-to-pitch-ai-services-to-your-current-clients">How do you pitch AI services to the clients you already work for?</a></h2>
             <p>Why existing clients are the best first buyers, how to pick the task to pitch, a short pitch script, the two-week trial, answers to the four common objections, and how to price it afterwards.</p>
             <a href="/blog/how-to-pitch-ai-services-to-your-current-clients" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="tools">
             <p class="article-meta">November 5, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/best-ai-tools-for-virtual-assistants">What are the best AI tools for virtual assistants?</a></h2>
             <p>The short AI tool stack for VAs, by job: one AI assistant, a meeting recorder, one automation tool and the AI inside the client's own apps. What it costs, what to skip, and a five-question test for any new tool.</p>
             <a href="/blog/best-ai-tools-for-virtual-assistants" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="client-work">
             <p class="article-meta">November 4, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/how-to-use-ai-for-inbox-and-calendar-management">How do virtual assistants use AI to manage a client's inbox and calendar?</a></h2>
             <p>A daily AI system for a client's inbox and calendar: the four-bucket sort, voice-matched drafts, a five-line morning brief, scheduling rules, what AI must never send alone, and three prompts.</p>
             <a href="/blog/how-to-use-ai-for-inbox-and-calendar-management" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="start">
             <p class="article-meta">November 4, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-become-an-ai-virtual-assistant">How do you become an AI virtual assistant?</a></h2>
             <p>What an AI virtual assistant actually does, the three levels of AI VA work, the skills clients pay for, the data rules to follow from day one, and a 30-day plan to land your first paid AI job.</p>
             <a href="/blog/how-to-become-an-ai-virtual-assistant" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 31, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/weekly-routine-to-keep-your-pipeline-full">How do you keep your pipeline full when you're busy with client work?</a></h2>
             <p>Why freelance income swings, a 30-minute weekly routine that survives busy months, the four numbers to watch, what to fix when each one is low, and three AI prompts that do the prep for you.</p>
             <a href="/blog/weekly-routine-to-keep-your-pipeline-full" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 30, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/how-to-use-ai-without-sounding-like-ai">How do you use AI to write without sounding like AI?</a></h2>
             <p>Why AI drafts sound generic, how to teach it your voice in one prompt, the words and rhythms that give it away, a three-pass editing routine, and the messages you should still write yourself.</p>
             <a href="/blog/how-to-use-ai-without-sounding-like-ai" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 29, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/what-should-a-freelancer-website-say">What should a freelancer's website say to turn visitors into clients?</a></h2>
             <p>The five pages a freelancer needs, what goes in the first screen, how to write a services page that sells, whether to show prices, the proof that matters, and three AI prompts to draft it in your own voice.</p>
             <a href="/blog/what-should-a-freelancer-website-say" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 28, 2026 &middot; 7 min read</p>
             <h2><a href="/blog/how-to-turn-one-off-clients-into-repeat-work">How do you turn one-off clients into repeat work and retainers?</a></h2>
             <p>How onboarding, weekly updates and visible results lead to a second project, when and how to offer a retainer, what to put in it, how to win back past clients, and three AI prompts for the whole cycle.</p>
             <a href="/blog/how-to-turn-one-off-clients-into-repeat-work" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 27, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-choose-a-niche-and-write-an-offer">How do you choose a niche and write an offer clients say yes to?</a></h2>
             <p>How to pick a niche from your own past work, name the problem in your client's words, write your one sentence, package a first offer with a result and a price, and test it before you commit.</p>
             <a href="/blog/how-to-choose-a-niche-and-write-an-offer" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="tools">
             <p class="article-meta">October 24, 2026 &middot; 9 min read</p>
             <h2><a href="/blog/how-to-choose-ai-tools-for-your-business">How do you choose AI tools that are safe and worth paying for in a small business?</a></h2>
             <p>Start from the workflow, not the tool. A 12-question checklist for data, security, fit and cost, the red flags to walk away from, a two-week trial plan, and three AI prompts to compare tools and write simple team rules.</p>
             <a href="/blog/how-to-choose-ai-tools-for-your-business" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 23, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-get-testimonials-from-clients">How do you get testimonials and case studies from clients that win you more work?</a></h2>
             <p>When to ask, the three questions that get specific, believable answers, how to turn a client result into a short case study, where to put them so buyers see them, and three AI prompts to draft and polish them with permission.</p>
             <a href="/blog/how-to-get-testimonials-from-clients" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 22, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-get-clients-on-linkedin">How do you get clients on LinkedIn without posting every day?</a></h2>
             <p>A five-second profile test, what to post (and how often), a 20-minute daily routine, how to move from a comment to a conversation without pitching, and three AI prompts for your headline, posts and messages.</p>
             <a href="/blog/how-to-get-clients-on-linkedin" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 21, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-price-your-services-and-write-a-proposal">How should freelancers price their services and write a proposal that gets signed?</a></h2>
             <p>How to price from the value of the result instead of your hours, when three options beat one, the one-page proposal that gets signed, how to raise your rates, and three AI prompts for pricing and proposals.</p>
             <a href="/blog/how-to-price-your-services-and-write-a-proposal" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 20, 2026 &middot; 8 min read</p>
             <h2><a href="/blog/how-to-write-a-cold-message-that-gets-a-reply">How do you write a cold message to a potential client that actually gets a reply?</a></h2>
             <p>A four-part structure for messages to people who don't know you yet, before-and-after examples, what to never write, how many to send a week, and three AI prompts for research and drafting in your own voice.</p>
             <a href="/blog/how-to-write-a-cold-message-that-gets-a-reply" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 20, 2026 &middot; 10 min read</p>
             <h2><a href="/blog/how-to-run-a-discovery-call">How do you run a discovery call that turns into a paying client?</a></h2>
             <p>A 45-minute call structure, the questions that matter most, how to bring up price without flinching, how to end with a next step booked, and three AI prompts for prep, practice and the recap.</p>
             <a href="/blog/how-to-run-a-discovery-call" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="tools">
             <p class="article-meta">October 19, 2026 &middot; 11 min read</p>
             <h2><a href="/blog/ai-setups-for-small-business">How do you actually put AI to work in a small company?</a></h2>
             <p>Five setups a small team can copy this week: a meeting agent that writes everyone's action steps, tagging @Claude in Slack to file tickets, Slack messages sent for you, a daily project digest and a weekly promises sweep.</p>
             <a href="/blog/ai-setups-for-small-business" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 19, 2026 &middot; 9 min read</p>
             <h2><a href="/blog/how-to-follow-up-with-prospects-who-stopped-replying">How do you follow up with a prospect who stopped replying?</a></h2>
             <p>How many times to follow up, when to do it after a message, a call or a proposal, what to say instead of &ldquo;just checking in,&rdquo; and three AI prompts that write the sequence in your voice.</p>
             <a href="/blog/how-to-follow-up-with-prospects-who-stopped-replying" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="tools">
             <p class="article-meta">October 16, 2026 &middot; 11 min read</p>
             <h2><a href="/blog/how-to-implement-ai-in-your-company">How should a company start implementing AI?</a></h2>
             <p>A seven-step rollout plan for small and mid-sized companies: pick the goals, match each workflow to the right level of AI, pilot with one team, and get people to actually use it.</p>
             <a href="/blog/how-to-implement-ai-in-your-company" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="tools">
             <p class="article-meta">October 15, 2026 &middot; 9 min read</p>
             <h2><a href="/blog/ai-agents-for-small-business">Which tasks should a small business hand to AI agents first?</a></h2>
             <p>A four-question test for spotting a good agent job, the first agents worth building, and the honest math on what they save.</p>
             <a href="/blog/ai-agents-for-small-business" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 14, 2026 &middot; 10 min read</p>
             <h2><a href="/blog/ai-prompts-to-get-clients">What are the best AI prompts to get clients?</a></h2>
             <p>What makes an AI prompt good at landing clients, and the 15 prompts that cover every step from finding prospects to a signed client.</p>
             <a href="/blog/ai-prompts-to-get-clients" class="btn btn-ghost btn-sm">Read the article</a>
           </li>
-          <li class="card">
+          <li class="card" data-category="clients">
             <p class="article-meta">October 10, 2026 &middot; 9 min read</p>
             <h2><a href="/blog/get-clients-from-your-network-with-ai">How to get your next client from people who already know you</a></h2>
             <p>Before you send one more cold message, work the list of people who already trust you. A six-step plan with four copy-and-paste AI prompts.</p>
@@ -388,6 +395,6 @@
   </footer>
 
   <script src="/main.js?v=16"></script>
-  <script src="/blog-search.js?v=1"></script>
+  <script src="/blog-search.js?v=2"></script>
 </body>
 </html>
