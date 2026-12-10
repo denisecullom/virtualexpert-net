@@ -48,7 +48,7 @@ var SETTINGS = {
 //
 // The funnel, as GA4 event names (see the funnel guide for the GA4 setup):
 //   1. page_view           every visit (automatic)
-//   2. view_item           a product page: /kits, /guide, /agents, /va-course, /membership
+//   2. view_item           a product page: /kits, /bookkeepers, /guide, /agents, /va-course, /membership
 //   3. email_signup        a free download or list signup (also sent as generate_lead)
 //   4. begin_checkout      a buy button click
 //   5. entry_purchase      a first-step product: kits, Playbook + Kit, Agents, bundle
@@ -141,6 +141,7 @@ var PRODUCT_PAGES = {
   guide: ['guide', 'bundle'],
   agents: ['agents', 'bundle'],
   kits: ['kit_inbox', 'kit_social', 'kit_books', 'kit_support', 'kit_website', 'kit_aeo', 'kits_all'],
+  bookkeepers: ['kit_books', 'kits_all'],
   'va-course': ['vacourse'],
   membership: ['lab']
 };
