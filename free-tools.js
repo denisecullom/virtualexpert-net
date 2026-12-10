@@ -262,7 +262,7 @@
     var val = function (id) { return $(id).value.trim(); };
     var buildPrompt = function () {
       var job = JOBS[sel.value];
-      var client = val('pg-client') || 'my client';
+      var client = val('pg-client') || '[client name]';
       var business = val('pg-business') || 'a small business';
       var audience = val('pg-audience');
       var tone = TONES[$('pg-tone').value];
