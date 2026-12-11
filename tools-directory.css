@@ -1,0 +1,24 @@
+/* /tools AI tools directory (search + chips come from blog-search.css) */
+.td-search { margin: 8px 0 18px; max-width: 900px; }
+.td-filters { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 14px; font-size: 0.95rem; color: var(--muted); }
+.td-filters label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
+.td-filters input { width: 17px; height: 17px; accent-color: var(--accent); }
+.td-section { margin-top: 52px; scroll-margin-top: 90px; }
+.td-section h2 { font-size: 1.7rem; margin-bottom: 6px; }
+.td-lead { color: var(--muted); margin-bottom: 18px; }
+.td-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.td-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+.td-card p { margin: 0; font-size: 0.97rem; }
+.td-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.td-head h3 { font-size: 1.15rem; margin: 0; }
+.td-head h3 a { text-decoration: none; }
+.td-head h3 a::after { content: " \2197"; font-size: 0.85em; }
+.td-meta { margin-top: auto !important; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.86rem !important; color: var(--muted); }
+.td-badge { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.td-free { background: #e4f4ea; color: #1d6b3c; }
+.td-trial { background: #eaf1f9; color: var(--teal); }
+.td-paid { background: #f1ecef; color: var(--muted); }
+.td-pick { background: var(--accent-soft); color: var(--accent-dark); }
+.td-empty { margin-top: 40px; }
+@media (max-width: 960px) { .td-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .td-grid { grid-template-columns: 1fr; } }
