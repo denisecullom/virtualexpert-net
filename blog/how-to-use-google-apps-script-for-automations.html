@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Use Google Apps Script for Automations (One Clear Example) | VirtualExpert.net</title>
+  <meta name="description" content="Google Apps Script is free code built into Google Sheets, Gmail and Drive. Follow one complete example: a sheet that emails overdue-invoice reminders every morning. Have AI write and explain the script, test it safely, then schedule it.">
+  <link rel="canonical" href="https://virtualexpert.net/blog/how-to-use-google-apps-script-for-automations">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="VirtualExpert.net">
+  <meta property="og:title" content="How to Use Google Apps Script for Automations (One Clear Example)">
+  <meta property="og:description" content="A step-by-step Google Apps Script tutorial for VAs: what Apps Script is, when to use it instead of Zapier or Make, a full invoice-reminder automation with the code, test mode, authorization, a daily trigger, sending limits, and prompts to have AI write your next script.">
+  <meta property="og:url" content="https://virtualexpert.net/blog/how-to-use-google-apps-script-for-automations">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=11">
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How to Use Google Apps Script for Automations (One Clear Example)", "description": "A step-by-step Google Apps Script tutorial for VAs: what Apps Script is, when to use it instead of Zapier or Make, a full invoice-reminder automation with the code, test mode, authorization, a daily trigger, sending limits, and prompts to have AI write your next script.", "datePublished": "2026-12-15", "dateModified": "2026-12-15", "author": {"@type": "Person", "name": "Denise Cullom", "url": "https://virtualexpert.net/about"}, "publisher": {"@type": "Organization", "name": "VirtualExpert.net", "url": "https://virtualexpert.net"}, "mainEntityOfPage": "https://virtualexpert.net/blog/how-to-use-google-apps-script-for-automations", "about": ["Virtual assistants", "Google Apps Script", "Google Sheets", "Gmail", "Automation", "AI services"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Articles", "item": "https://virtualexpert.net/blog"}, {"@type": "ListItem", "position": 2, "name": "How can virtual assistants use Google Apps Script to build automations?", "item": "https://virtualexpert.net/blog/how-to-use-google-apps-script-for-automations"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Google Apps Script?", "acceptedAnswer": {"@type": "Answer", "text": "Google Apps Script is a free scripting tool built into Google Sheets, Docs, Gmail, Calendar, Forms and Drive. Scripts are written in JavaScript, run on Google's servers and can be scheduled with triggers."}}, {"@type": "Question", "name": "Is Google Apps Script free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's included with personal Google accounts and Google Workspace. Daily quotas apply, such as about 100 email recipients a day from a consumer Gmail account and about 1,500 from Workspace."}}, {"@type": "Question", "name": "Do you need to know how to code to use Apps Script?", "acceptedAnswer": {"@type": "Answer", "text": "Not to start. AI assistants can write and explain Apps Script from a clear description of the sheet and the job. You do need to read the explanation, test in a safe mode and understand what the script does before using it with real data."}}, {"@type": "Question", "name": "How do you run an Apps Script automatically?", "acceptedAnswer": {"@type": "Answer", "text": "Add a trigger: in the Apps Script editor, open Triggers (the clock icon), click Add Trigger, choose the function and a time-driven or event-based source, such as a day timer for every morning, and save."}}, {"@type": "Question", "name": "Why does Google say the app isn't verified?", "acceptedAnswer": {"@type": "Answer", "text": "Scripts you write yourself aren't published apps, so Google shows a warning the first time you authorize them. If it's your own script and you understand what it does, choose Advanced and continue. Never authorize code you don't understand."}}, {"@type": "Question", "name": "Should I use Apps Script or Zapier?", "acceptedAnswer": {"@type": "Answer", "text": "Use Apps Script when the job stays inside Google's apps and the client wants no extra subscription. Use Zapier or Make when the job connects apps outside Google or the client wants to edit steps without code."}}]}]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="logo">VirtualExpert<span>.net</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav class="nav-links" id="nav-links" aria-label="Main">
+        <a href="/kits">VA Kits</a>
+        <a href="/va-course">VA Course</a>
+        <a href="/membership">AI VA Lab</a>
+        <a href="/blog" aria-current="page">Articles</a>
+        <a href="/free-tools">Free tools</a>
+        <a href="/ai-implementation">For businesses</a>
+        <a href="/ai-va-guide" class="btn btn-primary btn-sm">Free VA guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <article>
+      <header class="hero article-hero">
+        <div class="container narrow">
+          <p class="eyebrow"><a href="/blog">Articles</a> &middot; AI for VAs</p>
+          <h1>How can virtual assistants use Google Apps Script to build automations?</h1>
+          <p class="lead">If your client runs on Google Workspace or a Gmail account, there's a free automation tool already sitting inside their Google Sheets. It's called Apps Script. You don't need to be a programmer: AI can write the script, and this article walks you through one complete, useful example from blank sheet to running every morning.</p>
+          <p class="article-meta">By <a href="/about">Denise Cullom</a> &middot; December 15, 2026 &middot; 10 min read</p>
+        </div>
+      </header>
+
+      <div class="container narrow prose article-body">
+
+        <div class="card">
+          <p class="eyebrow">The short answer</p>
+          <p><strong>Google Apps Script</strong> is a free scripting tool built into Google Sheets, Docs, Gmail, Calendar and Drive. You open it from a sheet with <strong>Extensions &gt; Apps Script</strong>, paste a script, and set a <strong>trigger</strong> to run it on a schedule or when something changes. The clearest first project is a <strong>sheet of invoices that emails a polite reminder for each overdue one every morning</strong> and records the date it was sent. Have AI <strong>write and explain the script</strong>, run it in <strong>test mode</strong> first, then turn on a <strong>daily time trigger</strong>. Consumer Gmail accounts can email about <strong>100 recipients a day</strong> from scripts; Google Workspace accounts about 1,500.</p>
+        </div>
+
+        <p>In <a href="/blog/how-to-set-up-simple-ai-automations-for-clients">setting up simple AI automations</a> we used no-code tools like Zapier and Make, which connect many different apps. Apps Script is different: it only works inside Google's own apps, but there it is free, has no monthly task limits to pay for, and can do almost anything you can do by hand in a sheet, an inbox or a calendar. For a client who lives in Google, that makes it a powerful, cheap option.</p>
+
+        <h2>What is Google Apps Script?</h2>
+        <p>Apps Script is Google's built-in way to write small programs that work with your Google files and accounts. Scripts are written in JavaScript and run on Google's servers, so nothing needs installing and they keep running when your computer is off. A script can read and write a sheet, send email from Gmail, create calendar events, make Docs from a template, move files in Drive and more.</p>
+        <p>Scripts run on a <strong>trigger</strong>: when you click Run, at a time you choose (every hour, every morning, every Monday), or when something happens, such as a form being submitted or a sheet being opened or edited.</p>
+
+        <h2>When should you use Apps Script instead of Zapier or Make?</h2>
+        <ul>
+          <li><strong>Use Apps Script</strong> when everything involved is in Google (Sheets, Gmail, Calendar, Drive, Forms), when the client doesn't want another subscription, or when the job runs many times a day and would use up a paid plan's tasks.</li>
+          <li><strong>Use Zapier or Make</strong> when the job connects apps outside Google (a CRM, Slack, an online shop), when the client wants to see and change steps without reading code, or when nobody is comfortable maintaining a script.</li>
+        </ul>
+        <p>Rule of thumb: if you can describe the job as "every [time], look at this Google sheet and do [something] in Google," it's an Apps Script job.</p>
+
+        <h2>What will the example automation do?</h2>
+        <p>Many small businesses chase late invoices by hand, or forget to. This automation does it for them:</p>
+        <ol>
+          <li>A Google Sheet lists invoices: client, email, invoice number, amount, due date and status.</li>
+          <li>Every morning, the script checks each row.</li>
+          <li>If an invoice is <strong>past due and not marked Paid</strong>, it emails the client a polite reminder.</li>
+          <li>It writes the date in a "Last reminder" column and waits <strong>7 days</strong> before sending another, so nobody gets nagged daily.</li>
+        </ol>
+        <p>The same pattern (a sheet as the list, a check on each row, an email or action, a date stamp) works for dozens of jobs: contract renewals, appointment reminders, task deadlines, document expiry dates, follow-ups with leads.</p>
+
+        <h2>Step 1: How do you set up the sheet?</h2>
+        <p>Create a Google Sheet (in the client's account) with a tab named <strong>Invoices</strong> and these headers in row 1, columns A to G:</p>
+        <p><strong>Client</strong> | <strong>Email</strong> | <strong>Invoice</strong> | <strong>Amount</strong> | <strong>Due date</strong> | <strong>Status</strong> | <strong>Last reminder</strong></p>
+        <ul>
+          <li>Format column E (Due date) and column G (Last reminder) as dates: <strong>Format &gt; Number &gt; Date</strong>.</li>
+          <li>Column D is a plain number, without a currency sign.</li>
+          <li>In column F, use Paid or Unpaid. A dropdown (<strong>Insert &gt; Dropdown</strong>) prevents typos.</li>
+          <li>Add two or three test rows using <strong>your own email address</strong>, with due dates in the past.</li>
+        </ul>
+
+        <h2>Step 2: How do you open Apps Script and add the code?</h2>
+        <p>In the sheet, click <strong>Extensions &gt; Apps Script</strong>. A code editor opens in a new tab, linked to this sheet. Delete the sample code, paste the script below, change the sign-off, and click the save icon. Name the project something clear, such as "Invoice reminders".</p>
+
+        <div class="card" style="margin:24px 0">
+          <p class="eyebrow">The script: overdue invoice reminders</p>
+          <pre style="overflow-x:auto;white-space:pre;font-size:13px;line-height:1.5;margin:0"><code>// Settings: change these for your client
+const SHEET_NAME = 'Invoices';
+const TEST_MODE = true;        // true = log only, no emails sent
+const DAYS_BETWEEN = 7;        // wait this many days between reminders
+const SIGN_OFF = 'Thank you,\nThe team at [Business name]';
+
+function sendInvoiceReminders() {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_NAME);
+  const rows = sheet.getDataRange().getValues();
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const oneDay = 24 * 60 * 60 * 1000;
+
+  for (let i = 1; i &lt; rows.length; i++) {   // start at row 2 (row 1 is the header)
+    const [client, email, invoice, amount, dueDate, status, lastReminder] = rows[i];
+
+    if (status === 'Paid' || !email || !(dueDate instanceof Date)) continue;
+    if (dueDate &gt;= today) continue;                       // not overdue yet
+    if (lastReminder instanceof Date &amp;&amp;
+        (today - lastReminder) / oneDay &lt; DAYS_BETWEEN) continue;
+
+    const daysLate = Math.round((today - dueDate) / oneDay);
+    const subject = 'Friendly reminder: invoice ' + invoice;
+    const body =
+      'Hi ' + client + ',\n\n' +
+      'Just a friendly reminder that invoice ' + invoice + ' for $' +
+      Number(amount).toFixed(2) + ' was due ' + daysLate + ' days ago.\n\n' +
+      'If you have already paid, please ignore this note, and thank you. ' +
+      'If you have any questions, just reply to this email.\n\n' + SIGN_OFF;
+
+    if (TEST_MODE) {
+      Logger.log('Would email ' + email + ': ' + subject);
+    } else {
+      MailApp.sendEmail(email, subject, body);
+      sheet.getRange(i + 1, 7).setValue(today);           // column G
+    }
+  }
+}</code></pre>
+        </div>
+
+        <p>What each part does, in plain words:</p>
+        <ul>
+          <li><strong>Settings</strong> at the top: the tab name, test mode, the days between reminders and the sign-off. These are the only lines most people ever change.</li>
+          <li><strong>getValues()</strong> reads the whole sheet in one go. The loop starts at the second row because the first is the header.</li>
+          <li>The three <strong>continue</strong> lines skip rows that are paid, missing an email or a date, not overdue yet, or reminded less than 7 days ago.</li>
+          <li>The <strong>email</strong> is built from the row's own details, so each client gets a personal message.</li>
+          <li>In <strong>test mode</strong> it only writes to the log. With test mode off, it sends the email and writes today's date into column G.</li>
+        </ul>
+
+        <h2>Step 3: How do you test it safely?</h2>
+        <ol>
+          <li>Leave <strong>TEST_MODE = true</strong>. In the editor, choose <strong>sendInvoiceReminders</strong> in the function menu and click <strong>Run</strong>.</li>
+          <li>The first time, Google asks you to <strong>authorize</strong> the script to see your spreadsheets and send email as you. Because it's your own script and not a published app, you'll see a "Google hasn't verified this app" screen: click <strong>Advanced</strong>, then <strong>Go to [project name]</strong>, and allow. Read the permissions before you accept, and only do this for code you understand.</li>
+          <li>Open the <strong>Execution log</strong>. You should see one "Would email..." line for each overdue, unpaid test row, and none for paid or future rows.</li>
+          <li>Change <strong>TEST_MODE</strong> to <strong>false</strong>, save, and run again. Check your own inbox for the test emails and check that column G now has today's date.</li>
+          <li>Run it once more. Nothing should send, because each row was reminded today.</li>
+        </ol>
+        <p>Only when all five checks pass should you replace your test rows with real invoices.</p>
+
+        <h2>Step 4: How do you make it run every morning?</h2>
+        <ol>
+          <li>In the Apps Script editor, click the <strong>clock icon (Triggers)</strong> on the left.</li>
+          <li>Click <strong>Add Trigger</strong>.</li>
+          <li>Choose function <strong>sendInvoiceReminders</strong>, event source <strong>Time-driven</strong>, type <strong>Day timer</strong>, and a time window such as <strong>8am to 9am</strong>.</li>
+          <li>Under failure notifications, choose <strong>Notify me daily</strong>, so you hear about it if a run fails.</li>
+          <li>Save. The script now runs every day in that window, in the time zone set for the project.</li>
+        </ol>
+
+        <h2>What limits and risks should you know about?</h2>
+        <ul>
+          <li><strong>Email limits:</strong> scripts on a consumer Gmail account can email about 100 recipients a day; Google Workspace accounts about 1,500. Check Google's current quotas page if a client sends a lot.</li>
+          <li><strong>Run time:</strong> a single run can last up to 6 minutes, which is plenty for a sheet of a few thousand rows.</li>
+          <li><strong>Whose account:</strong> the script sends from the account that set up the trigger. Build it in the <strong>client's account</strong>, so emails come from them and keep running if you stop working together.</li>
+          <li><strong>Sheet changes:</strong> if someone moves or renames columns, the script reads the wrong data. Protect the header row (<strong>Data &gt; Protect sheets and ranges</strong>) and note the column order in your documentation.</li>
+          <li><strong>Sensitive data:</strong> when you ask AI to write or fix a script, share the column names and a made-up sample row, never real client details. See <a href="/blog/how-to-keep-client-data-safe-when-using-ai">keeping client data safe</a>.</li>
+        </ul>
+
+        <h2>How do you use AI to write your next script?</h2>
+        <p>ChatGPT, Claude and Gemini all write Apps Script well. The trick is describing the sheet exactly and asking for test mode and plain explanations, as in the prompts below. Always run in test mode first, read the explanation, and don't deploy a script you couldn't describe to the client in two sentences. Then write it up on one page like any other automation: what it does, which account, the trigger, how to pause it (delete the trigger), and who to contact.</p>
+        <p>Ideas for your next ones: a form that sends a personal confirmation email and adds a calendar event; a Monday summary email of a client's sheet (see <a href="/blog/how-to-use-ai-for-spreadsheets-and-data-entry">AI for spreadsheets</a>); a Doc generated from a template for each new row; a daily list of contracts that expire in the next 30 days.</p>
+
+        <h2>Which prompts should you use?</h2>
+        <p>Write a new script:</p>
+
+        <div class="card prompt">
+          <div class="prompt-head"><b>1</b><h3>Write an Apps Script automation</h3><span class="pill">Prompt</span></div>
+          <p class="prompt-text">Write a Google Apps Script bound to a Google Sheet. Tab name: [name]. Columns, with headers in row 1: [A: ..., B: ..., and so on, with formats]. Every [time] it should [what to do, for example email the address in column B when the date in column E is within 3 days], then [record what it did, for example write today's date in column G], and never repeat the action for the same row within [number] days. Put the settings at the top, include a TEST_MODE that only logs, use plain variable names, and add a short comment on each part. Then explain in plain words how to install it, test it, and add a time-driven trigger.</p>
+          <button type="button" class="btn btn-ghost btn-sm copy">Copy prompt</button>
+        </div>
+
+        <p>Explain a script before you trust it:</p>
+
+        <div class="card prompt">
+          <div class="prompt-head"><b>2</b><h3>Explain this script</h3><span class="pill">Prompt</span></div>
+          <p class="prompt-text">Explain this Google Apps Script in plain words for someone who doesn't code: [paste]. What does it read, what does it change or send, when does it run, and what permissions will it ask for? List anything that could go wrong (wrong column, sending twice, hitting email limits, deleting data) and how to test it safely before using real data.</p>
+          <button type="button" class="btn btn-ghost btn-sm copy">Copy prompt</button>
+        </div>
+
+        <p>Fix an error:</p>
+
+        <div class="card prompt">
+          <div class="prompt-head"><b>3</b><h3>Fix an Apps Script error</h3><span class="pill">Prompt</span></div>
+          <p class="prompt-text">This Google Apps Script gives this error: [paste the error and the line number]. Script: [paste]. Sheet layout: [tab name and columns, with a made-up sample row]. Explain what's causing it in one or two sentences, then give the corrected code and tell me exactly what changed.</p>
+          <button type="button" class="btn btn-ghost btn-sm copy">Copy prompt</button>
+        </div>
+
+        <p>Build the invoice reminder for your own VA business first. It's useful, it's low-risk, and it's a real working example to show clients when you offer to build theirs.</p>
+
+
+        <div class="card article-cta">
+          <p class="eyebrow">Free download</p>
+          <h3>The AI-Ready VA Starter Guide</h3>
+          <p>The free 14-page guide shows you 10 AI services to offer clients, what to charge for each, and a pitch you can send a current client today. Want ready-made services that include automations like this one? The Bookkeeping Prep Kit covers invoice reminders and month-end prep from start to finish.</p>
+          <div class="cta-row" style="margin-top:18px">
+            <a href="/ai-va-guide" class="btn btn-primary">Get the free guide</a>
+            <a href="/kits" class="btn btn-ghost">See the client kits</a>
+          </div>
+        </div>
+
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is Google Apps Script?</summary>
+            <p>Google Apps Script is a free scripting tool built into Google Sheets, Docs, Gmail, Calendar, Forms and Drive. Scripts are written in JavaScript, run on Google's servers and can be scheduled with triggers.</p>
+          </details>
+          <details>
+            <summary>Is Google Apps Script free?</summary>
+            <p>Yes. It's included with personal Google accounts and Google Workspace. Daily quotas apply, such as about 100 email recipients a day from a consumer Gmail account and about 1,500 from Workspace.</p>
+          </details>
+          <details>
+            <summary>Do you need to know how to code to use Apps Script?</summary>
+            <p>Not to start. AI assistants can write and explain Apps Script from a clear description of the sheet and the job. You do need to read the explanation, test in a safe mode and understand what the script does before using it with real data.</p>
+          </details>
+          <details>
+            <summary>How do you run an Apps Script automatically?</summary>
+            <p>Add a trigger: in the Apps Script editor, open Triggers (the clock icon), click Add Trigger, choose the function and a time-driven or event-based source, such as a day timer for every morning, and save.</p>
+          </details>
+          <details>
+            <summary>Why does Google say the app isn't verified?</summary>
+            <p>Scripts you write yourself aren't published apps, so Google shows a warning the first time you authorize them. If it's your own script and you understand what it does, choose Advanced and continue. Never authorize code you don't understand.</p>
+          </details>
+          <details>
+            <summary>Should I use Apps Script or Zapier?</summary>
+            <p>Use Apps Script when the job stays inside Google's apps and the client wants no extra subscription. Use Zapier or Make when the job connects apps outside Google or the client wants to edit steps without code.</p>
+          </details>
+        </div>
+
+        <p class="article-aside" style="margin-top:32px">Apps Script pairs well with <a href="/blog/how-to-set-up-simple-ai-automations-for-clients">setting up simple AI automations</a> and <a href="/blog/how-to-use-ai-for-bookkeeping-prep">using AI for bookkeeping prep</a>.</p>
+
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="/" class="logo">VirtualExpert<span>.net</span></a>
+      <div class="footer-links">
+        <a href="/blog">Articles</a>
+        <a href="/ai-va-guide">Free VA guide</a>
+        <a href="/scorecard">Pipeline scorecard</a>
+        <a href="/free-tools">Free AI tools</a>
+        <a href="/free-prompts">Free prompts</a>
+        <a href="/ai-workforce">AI workforce guide</a>
+        <a href="/guide">Playbook + Kit</a>
+        <a href="/agents">AI Agents</a>
+        <a href="/va-course">VA Course</a>
+        <a href="/kits">VA client kits</a>
+        <a href="/bookkeepers">For bookkeepers</a>
+        <a href="/membership">AI VA Lab</a>
+        <a href="/tools">AI tools</a>
+        <a href="/ai-implementation">AI for companies</a>
+        <a href="/hire-a-va">Hire an AI-trained VA</a>
+        <a href="/become-a-va">Join the VA network</a>
+        <a href="/consulting">Consulting</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/refunds">Refunds</a>
+        <a href="/terms">Terms</a>
+      </div>
+      <span>&copy; <span class="year"></span> VirtualExpert.net</span>
+    </div>
+  </footer>
+
+  <script src="/main.js?v=17"></script>
+</body>
+</html>
