@@ -10,14 +10,17 @@ var SETTINGS = {
     guide: 'https://buy.stripe.com/4gMaEX2Fg084ei2dU387K00',   // The AI Client Playbook + Kit, $29
     agents: 'https://buy.stripe.com/4gM00jcfQbQM4Hs17h87K03',  // 20 AI Agents That Pay for Themselves, $49
     bundle: 'https://buy.stripe.com/eVq5kDgw6aMI1vgdU387K02',  // All three, $59
-    // Done-for-you client kits for VAs ($49 each, all six $99).
-    kit_inbox: 'https://buy.stripe.com/aFa5kDenY2gc4Hsg2b87K0d',    // Inbox & Calendar Kit, $49
-    kit_social: 'https://buy.stripe.com/5kQ5kDdjU2gc7TE6rB87K0e',   // Social Content Kit, $49
-    kit_books: 'https://buy.stripe.com/eVq14ncfQ3kgfm65nx87K0f',    // Bookkeeping Prep Kit, $49
-    kit_support: 'https://buy.stripe.com/fZufZhcfQ2gcei203d87K0g',  // Customer Support Kit, $49
-    kit_website: 'https://buy.stripe.com/28EcN50x8dYU1vg03d87K0j',  // Client Website Kit, $49
-    kit_aeo: 'https://buy.stripe.com/28E8wPgw64okei23fp87K0k',      // AEO & SEO Content Kit, $49
-    kits_all: 'https://buy.stripe.com/3cIcN53Jk5soei2bLV87K0h',     // All six kits, $99
+    // Done-for-you client kits for VAs. Holiday sale links ($7 each, all six $19) through Jan 1 2027.
+    // Regular links ($49 / $99, still active in Stripe): inbox aFa5kDenY2gc4Hsg2b87K0d, social 5kQ5kDdjU2gc7TE6rB87K0e,
+    // books eVq14ncfQ3kgfm65nx87K0f, support fZufZhcfQ2gcei203d87K0g, website 28EcN50x8dYU1vg03d87K0j,
+    // aeo 28E8wPgw64okei23fp87K0k, all six 3cIcN53Jk5soei2bLV87K0h.
+    kit_inbox: 'https://buy.stripe.com/3cIaEXbbM8EA3Do8zJ87K0l',    // Inbox & Calendar Kit, $7 (holiday)
+    kit_social: 'https://buy.stripe.com/14AbJ1a7IcUQc9U4jt87K0m',   // Social Content Kit, $7 (holiday)
+    kit_books: 'https://buy.stripe.com/14AbJ12Fg1c87TE4jt87K0n',    // Bookkeeping Prep Kit, $7 (holiday)
+    kit_support: 'https://buy.stripe.com/6oU6oH2Fg9IE1vg9DN87K0o',  // Customer Support Kit, $7 (holiday)
+    kit_website: 'https://buy.stripe.com/4gM8wP0x81c8c9U3fp87K0p',  // Client Website Kit, $7 (holiday)
+    kit_aeo: 'https://buy.stripe.com/6oU7sLenY2gca1M5nx87K0q',      // AEO & SEO Content Kit, $7 (holiday)
+    kits_all: 'https://buy.stripe.com/9B69AT2FgbQM6PA4jt87K0r',     // All six kits, $19 (holiday)
     lab: 'https://buy.stripe.com/5kQaEX0x8f2Yb5QeY787K0c',          // AI VA Lab membership, $29/month (Stripe subscription)
     vacourse: 'https://buy.stripe.com/eVq9AT1Bc8EAei217h87K04', // The AI-Ready VA Course, $297
     vacourse_kits: 'https://buy.stripe.com/aFa9AT5RsdYUc9U9DN87K0i'  // Course + all six kits, $347
@@ -59,13 +62,13 @@ var PRODUCTS = {
   guide: { item_id: 'guide', item_name: 'The AI Client Playbook + Kit', price: 29, item_category: 'entry' },
   agents: { item_id: 'agents', item_name: '20 AI Agents That Pay for Themselves', price: 49, item_category: 'entry' },
   bundle: { item_id: 'bundle', item_name: 'The Complete AI Bundle', price: 59, item_category: 'entry' },
-  kit_inbox: { item_id: 'kit_inbox', item_name: 'Inbox & Calendar Client Kit', price: 49, item_category: 'entry' },
-  kit_social: { item_id: 'kit_social', item_name: 'Social Content Client Kit', price: 49, item_category: 'entry' },
-  kit_books: { item_id: 'kit_books', item_name: 'Bookkeeping Prep Client Kit', price: 49, item_category: 'entry' },
-  kit_support: { item_id: 'kit_support', item_name: 'Customer Support Client Kit', price: 49, item_category: 'entry' },
-  kit_website: { item_id: 'kit_website', item_name: 'Client Website Client Kit', price: 49, item_category: 'entry' },
-  kit_aeo: { item_id: 'kit_aeo', item_name: 'AEO & SEO Content Client Kit', price: 49, item_category: 'entry' },
-  kits_all: { item_id: 'kits_all', item_name: 'All six client kits', price: 99, item_category: 'entry' },
+  kit_inbox: { item_id: 'kit_inbox', item_name: 'Inbox & Calendar Client Kit', price: 7, item_category: 'entry' },
+  kit_social: { item_id: 'kit_social', item_name: 'Social Content Client Kit', price: 7, item_category: 'entry' },
+  kit_books: { item_id: 'kit_books', item_name: 'Bookkeeping Prep Client Kit', price: 7, item_category: 'entry' },
+  kit_support: { item_id: 'kit_support', item_name: 'Customer Support Client Kit', price: 7, item_category: 'entry' },
+  kit_website: { item_id: 'kit_website', item_name: 'Client Website Client Kit', price: 7, item_category: 'entry' },
+  kit_aeo: { item_id: 'kit_aeo', item_name: 'AEO & SEO Content Client Kit', price: 7, item_category: 'entry' },
+  kits_all: { item_id: 'kits_all', item_name: 'All six client kits', price: 19, item_category: 'entry' },
   lab: { item_id: 'lab', item_name: 'AI VA Lab membership (monthly)', price: 29, item_category: 'upgrade' },
   vacourse: { item_id: 'vacourse', item_name: 'The AI-Ready VA Course', price: 297, item_category: 'upgrade' },
   vacourse_kits: { item_id: 'vacourse_kits', item_name: 'The AI-Ready VA Course + all six client kits', price: 347, item_category: 'upgrade' },

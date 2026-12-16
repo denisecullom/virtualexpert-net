@@ -34,13 +34,13 @@ var SITE_GROUP = 'VirtualExpert';
 // checkout, and the page that explains the product. Keyed by the link's
 // metadata.site_key (copied onto every checkout it creates).
 var PRODUCTS = {
-  kit_inbox:     { name: 'Inbox & Calendar Kit', price: '$49', buy: 'https://buy.stripe.com/aFa5kDenY2gc4Hsg2b87K0d', page: 'https://virtualexpert.net/kits' },
-  kit_social:    { name: 'Social Content Kit', price: '$49', buy: 'https://buy.stripe.com/5kQ5kDdjU2gc7TE6rB87K0e', page: 'https://virtualexpert.net/kits' },
-  kit_books:     { name: 'Bookkeeping Prep Kit', price: '$49', buy: 'https://buy.stripe.com/eVq14ncfQ3kgfm65nx87K0f', page: 'https://virtualexpert.net/kits' },
-  kit_support:   { name: 'Customer Support Kit', price: '$49', buy: 'https://buy.stripe.com/fZufZhcfQ2gcei203d87K0g', page: 'https://virtualexpert.net/kits' },
-  kit_website:   { name: 'Client Website Kit', price: '$49', buy: 'https://buy.stripe.com/28EcN50x8dYU1vg03d87K0j', page: 'https://virtualexpert.net/kits' },
-  kit_aeo:       { name: 'AEO & SEO Content Kit', price: '$49', buy: 'https://buy.stripe.com/28E8wPgw64okei23fp87K0k', page: 'https://virtualexpert.net/kits' },
-  kits_all:      { name: 'All Six Client Kits', price: '$99', buy: 'https://buy.stripe.com/3cIcN53Jk5soei2bLV87K0h', page: 'https://virtualexpert.net/kits' },
+  kit_inbox:     { name: 'Inbox & Calendar Kit', price: '$7', buy: 'https://buy.stripe.com/3cIaEXbbM8EA3Do8zJ87K0l', page: 'https://virtualexpert.net/kits' },
+  kit_social:    { name: 'Social Content Kit', price: '$7', buy: 'https://buy.stripe.com/14AbJ1a7IcUQc9U4jt87K0m', page: 'https://virtualexpert.net/kits' },
+  kit_books:     { name: 'Bookkeeping Prep Kit', price: '$7', buy: 'https://buy.stripe.com/14AbJ12Fg1c87TE4jt87K0n', page: 'https://virtualexpert.net/kits' },
+  kit_support:   { name: 'Customer Support Kit', price: '$7', buy: 'https://buy.stripe.com/6oU6oH2Fg9IE1vg9DN87K0o', page: 'https://virtualexpert.net/kits' },
+  kit_website:   { name: 'Client Website Kit', price: '$7', buy: 'https://buy.stripe.com/4gM8wP0x81c8c9U3fp87K0p', page: 'https://virtualexpert.net/kits' },
+  kit_aeo:       { name: 'AEO & SEO Content Kit', price: '$7', buy: 'https://buy.stripe.com/6oU7sLenY2gca1M5nx87K0q', page: 'https://virtualexpert.net/kits' },
+  kits_all:      { name: 'All Six Client Kits', price: '$19', buy: 'https://buy.stripe.com/9B69AT2FgbQM6PA4jt87K0r', page: 'https://virtualexpert.net/kits' },
   vacourse:      { name: 'AI-Ready VA Course', price: '$297', buy: 'https://buy.stripe.com/eVq9AT1Bc8EAei217h87K04', page: 'https://virtualexpert.net/va-course' },
   vacourse_kits: { name: 'AI-Ready VA Course + all six client kits', price: '$347', buy: 'https://buy.stripe.com/aFa9AT5RsdYUc9U9DN87K0i', page: 'https://virtualexpert.net/va-course' },
   lab:           { name: 'AI VA Lab membership', price: '$29/month', buy: 'https://buy.stripe.com/5kQaEX0x8f2Yb5QeY787K0c', page: 'https://virtualexpert.net/membership' },
