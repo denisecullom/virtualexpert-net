@@ -14,13 +14,13 @@ var SETTINGS = {
     // Regular links ($49 / $99, still active in Stripe): inbox aFa5kDenY2gc4Hsg2b87K0d, social 5kQ5kDdjU2gc7TE6rB87K0e,
     // books eVq14ncfQ3kgfm65nx87K0f, support fZufZhcfQ2gcei203d87K0g, website 28EcN50x8dYU1vg03d87K0j,
     // aeo 28E8wPgw64okei23fp87K0k, all six 3cIcN53Jk5soei2bLV87K0h.
-    kit_inbox: 'https://buy.stripe.com/aFa5kDenY2gc4Hsg2b87K0d',    // Inbox & Calendar Kit, $49
-    kit_social: 'https://buy.stripe.com/5kQ5kDdjU2gc7TE6rB87K0e',   // Social Content Kit, $49
-    kit_books: 'https://buy.stripe.com/eVq14ncfQ3kgfm65nx87K0f',    // Bookkeeping Prep Kit, $49
-    kit_support: 'https://buy.stripe.com/fZufZhcfQ2gcei203d87K0g',  // Customer Support Kit, $49
-    kit_website: 'https://buy.stripe.com/28EcN50x8dYU1vg03d87K0j',  // Client Website Kit, $49
-    kit_aeo: 'https://buy.stripe.com/28E8wPgw64okei23fp87K0k',      // AEO & SEO Content Kit, $49
-    kits_all: 'https://buy.stripe.com/3cIcN53Jk5soei2bLV87K0h',     // All six kits, $99
+    kit_inbox: 'https://buy.stripe.com/3cIaEXbbM8EA3Do8zJ87K0l',    // Inbox & Calendar Kit, $7 (holiday)
+    kit_social: 'https://buy.stripe.com/14AbJ1a7IcUQc9U4jt87K0m',   // Social Content Kit, $7 (holiday)
+    kit_books: 'https://buy.stripe.com/14AbJ12Fg1c87TE4jt87K0n',    // Bookkeeping Prep Kit, $7 (holiday)
+    kit_support: 'https://buy.stripe.com/6oU6oH2Fg9IE1vg9DN87K0o',  // Customer Support Kit, $7 (holiday)
+    kit_website: 'https://buy.stripe.com/4gM8wP0x81c8c9U3fp87K0p',  // Client Website Kit, $7 (holiday)
+    kit_aeo: 'https://buy.stripe.com/6oU7sLenY2gca1M5nx87K0q',      // AEO & SEO Content Kit, $7 (holiday)
+    kits_all: 'https://buy.stripe.com/9B69AT2FgbQM6PA4jt87K0r',     // All six kits, $19 (holiday)
     lab: 'https://buy.stripe.com/5kQaEX0x8f2Yb5QeY787K0c',          // AI VA Lab membership, $29/month (Stripe subscription)
     vacourse: 'https://buy.stripe.com/eVq9AT1Bc8EAei217h87K04', // The AI-Ready VA Course, $297
     vacourse_kits: 'https://buy.stripe.com/aFa9AT5RsdYUc9U9DN87K0i'  // Course + all six kits, $347
