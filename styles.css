@@ -381,3 +381,11 @@ ul.check li::before { content: ""; position: absolute; left: 0; top: 0.5em; widt
 .case-empty { grid-column: 1 / -1; text-align: center; }
 .case-empty .btn { margin-top: 10px; }
 .case-note { text-align: center; margin-top: 28px; }
+
+/* Holiday sale (Dec 2026 - Jan 1 2027). Remove with the sale. */
+.sale-strip { background: var(--accent-dark); color: #fff; text-align: center; padding: 12px 0; font-size: 0.98rem; }
+.sale-strip s { opacity: 0.75; }
+.sale-strip b { font-size: 1.1rem; }
+.sale-strip a { color: #fff; font-weight: 600; text-decoration: underline; margin-left: 6px; }
+.price s.was, s.was { color: var(--muted); font-size: 0.6em; font-weight: 400; margin-right: 4px; }
+.sale-badge { display: inline-block; background: var(--accent-soft); color: var(--accent-dark); font-size: 0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; letter-spacing: 0.02em; align-self: flex-start; }
