@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ChatGPT vs. Claude for Virtual Assistants: Which Should You Use?</title>
-  <meta name="description" content="Both ChatGPT and Claude handle core VA work well and cost about $20 a month.">
+  <title>ChatGPT vs. Claude for Virtual Assistants (and vs. a Human VA)</title>
+  <meta name="description" content="ChatGPT and Claude both handle core VA work for about $20 a month. Which to use, how VAs use Claude, and whether ChatGPT can replace a virtual assistant.">
   <link rel="canonical" href="https://virtualexpert.net/blog/chatgpt-vs-claude-for-virtual-assistants">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="VirtualExpert.net">
-  <meta property="og:title" content="ChatGPT vs. Claude for Virtual Assistants: Which Should You Use?">
-  <meta property="og:description" content="A practical comparison of ChatGPT and Claude for virtual assistant work: writing, long documents, saved instructions, connections to client apps, images, cost and data settings, with a one-hour test to decide.">
+  <meta property="og:title" content="ChatGPT vs. Claude for Virtual Assistants (and vs. a Human VA)">
+  <meta property="og:description" content="A practical comparison of ChatGPT and Claude for virtual assistant work, how VAs use Claude for clients, and an honest answer to whether ChatGPT can replace a virtual assistant.">
   <meta property="og:url" content="https://virtualexpert.net/blog/chatgpt-vs-claude-for-virtual-assistants">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -17,8 +17,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css?v=12">
+  <style>.prompt-table{width:100%;border-collapse:collapse;font-size:.95rem;margin:16px 0}.prompt-table th,.prompt-table td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid rgba(0,0,0,.1)}.prompt-table th{font-weight:600}.table-wrap{overflow-x:auto}</style>
   <script type="application/ld+json">
-  {"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ChatGPT vs. Claude for Virtual Assistants: Which Should You Use?", "description": "A practical comparison of ChatGPT and Claude for virtual assistant work: writing, long documents, saved instructions, connections to client apps, images, cost and data settings, with a one-hour test to decide.", "datePublished": "2026-11-06", "dateModified": "2026-11-06", "author": {"@type": "Person", "name": "Denise Cullom", "url": "https://virtualexpert.net/about"}, "publisher": {"@type": "Organization", "name": "VirtualExpert.net", "url": "https://virtualexpert.net"}, "mainEntityOfPage": "https://virtualexpert.net/blog/chatgpt-vs-claude-for-virtual-assistants", "about": ["Virtual assistants", "ChatGPT", "Claude", "AI tools", "AI comparison"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Articles", "item": "https://virtualexpert.net/blog"}, {"@type": "ListItem", "position": 2, "name": "ChatGPT vs. Claude: which is better for virtual assistants?", "item": "https://virtualexpert.net/blog/chatgpt-vs-claude-for-virtual-assistants"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is ChatGPT or Claude better for virtual assistants?", "acceptedAnswer": {"@type": "Answer", "text": "Both handle core VA work well. Claude tends to write more natural client emails and follows long standing instructions and documents well; ChatGPT has the broadest built-in features, including images and voice. Use the one your client already pays for, or test both on one real task and keep the one that needs fewer edits."}}, {"@type": "Question", "name": "How much do ChatGPT and Claude cost?", "acceptedAnswer": {"@type": "Answer", "text": "Both have a free tier and a paid individual plan at about $20 a month, plus higher tiers for heavy use and team or business plans with admin controls. Check each tool's pricing page, because plans change."}}, {"@type": "Question", "name": "Can ChatGPT and Claude remember instructions for each client?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both let you create a project per client with standing instructions and reference files, such as a voice guide and FAQ, that every chat in the project uses. Keep a copy of the instructions in your own document too."}}, {"@type": "Question", "name": "Which AI is better at writing in a client's voice?", "acceptedAnswer": {"@type": "Answer", "text": "Many people find Claude's drafts sound more natural with less editing, but either tool improves far more from a short voice guide, two or three real writing samples and a list of words to avoid than from switching tools."}}, {"@type": "Question", "name": "Can a virtual assistant use both ChatGPT and Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Different clients often pay for different tools. Have one home tool you know deeply and be competent in the other, rather than splitting your daily practice evenly."}}, {"@type": "Question", "name": "Is it safe to use ChatGPT or Claude with client data?", "acceptedAnswer": {"@type": "Answer", "text": "With the right setup. Turn off the setting that allows your chats to be used for model training, or use a team or business plan, never paste passwords, full financial or ID numbers or health details, and have a human check anything before it goes out."}}, {"@type": "Question", "name": "Which AI tool should I learn first as a new AI VA?", "acceptedAnswer": {"@type": "Answer", "text": "Whichever your current clients use. If they don't use either, run one real weekly task through both for an hour and pick the one whose output you'd send with the fewest edits, then stick with it for at least three months."}}]}]}
+  {"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ChatGPT vs. Claude for Virtual Assistants (and vs. a Human VA)", "description": "A practical comparison of ChatGPT and Claude for virtual assistant work, how VAs use Claude for clients, and an honest answer to whether ChatGPT can replace a virtual assistant.", "datePublished": "2026-11-06", "dateModified": "2026-12-17", "author": {"@type": "Person", "name": "Denise Cullom", "url": "https://virtualexpert.net/about"}, "publisher": {"@type": "Organization", "name": "VirtualExpert.net", "url": "https://virtualexpert.net"}, "mainEntityOfPage": "https://virtualexpert.net/blog/chatgpt-vs-claude-for-virtual-assistants", "about": ["Virtual assistants", "ChatGPT", "Claude", "AI tools", "AI comparison"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Articles", "item": "https://virtualexpert.net/blog"}, {"@type": "ListItem", "position": 2, "name": "ChatGPT vs. Claude: which is better for virtual assistants?", "item": "https://virtualexpert.net/blog/chatgpt-vs-claude-for-virtual-assistants"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is ChatGPT or Claude better for virtual assistants?", "acceptedAnswer": {"@type": "Answer", "text": "Both handle core VA work well. Claude tends to write more natural client emails and follows long standing instructions and documents well; ChatGPT has the broadest built-in features, including images and voice. Use the one your client already pays for, or test both on one real task and keep the one that needs fewer edits."}}, {"@type": "Question", "name": "How much do ChatGPT and Claude cost?", "acceptedAnswer": {"@type": "Answer", "text": "Both have a free tier and a paid individual plan at about $20 a month, plus higher tiers for heavy use and team or business plans with admin controls. Check each tool's pricing page, because plans change."}}, {"@type": "Question", "name": "Can ChatGPT and Claude remember instructions for each client?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both let you create a project per client with standing instructions and reference files, such as a voice guide and FAQ, that every chat in the project uses. Keep a copy of the instructions in your own document too."}}, {"@type": "Question", "name": "Which AI is better at writing in a client's voice?", "acceptedAnswer": {"@type": "Answer", "text": "Many people find Claude's drafts sound more natural with less editing, but either tool improves far more from a short voice guide, two or three real writing samples and a list of words to avoid than from switching tools."}}, {"@type": "Question", "name": "Can a virtual assistant use both ChatGPT and Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Different clients often pay for different tools. Have one home tool you know deeply and be competent in the other, rather than splitting your daily practice evenly."}}, {"@type": "Question", "name": "Is it safe to use ChatGPT or Claude with client data?", "acceptedAnswer": {"@type": "Answer", "text": "With the right setup. Turn off the setting that allows your chats to be used for model training, or use a team or business plan, never paste passwords, full financial or ID numbers or health details, and have a human check anything before it goes out."}}, {"@type": "Question", "name": "Which AI tool should I learn first as a new AI VA?", "acceptedAnswer": {"@type": "Answer", "text": "Whichever your current clients use. If they don't use either, run one real weekly task through both for an hour and pick the one whose output you'd send with the fewest edits, then stick with it for at least three months."}}, {"@type": "Question", "name": "Can ChatGPT replace a virtual assistant?", "acceptedAnswer": {"@type": "Answer", "text": "Not fully. ChatGPT and Claude can draft, summarize, research and sort, but they don't know the business, decide priorities, follow through with people or take responsibility. Most business owners who try AI on its own still need someone to run it, which is why VAs who use AI well are in demand."}}, {"@type": "Question", "name": "Is Claude good for virtual assistants?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude is well suited to VA work that involves writing in a client's voice, following long standing instructions and working from long documents such as transcripts, manuals and FAQs. Set up one project per client with instructions and reference files, and check its output before anything reaches the client."}}]}]}
   </script>
 </head>
 <body>
@@ -48,7 +49,7 @@
           <p class="eyebrow"><a href="/blog">Articles</a> &middot; AI for VAs</p>
           <h1>ChatGPT vs. Claude: which is better for virtual assistants?</h1>
           <p class="lead">It's the question every VA asks once they decide to get serious about AI. The honest answer is that both are good enough, and the choice matters less than people think. But there are real differences in how they fit VA work, and here they are.</p>
-          <p class="article-meta">By <a href="/about">Denise Cullom</a> &middot; November 6, 2026 &middot; 6 min read</p>
+          <p class="article-meta">By <a href="/about">Denise Cullom</a> &middot; November 6, 2026 &middot; Updated December 17, 2026 &middot; 9 min read</p>
         </div>
       </header>
 
@@ -99,6 +100,34 @@
 
         <h2>Can a VA use both?</h2>
         <p>Yes, and many end up doing so because different clients pay for different tools. That's fine. What doesn't work is splitting your own daily practice between them and never getting deep in either. Have one home tool you know inside out and be competent in the other.</p>
+
+        <h2>How do virtual assistants use Claude for client work?</h2>
+        <p>If you choose Claude, these are the five uses that pay off fastest for VAs. All of them work in ChatGPT too, with the same setup.</p>
+        <ol>
+          <li><strong>One project per client.</strong> Standing instructions plus the client's voice guide, FAQ, price list and key contacts, so every chat starts out knowing the business.</li>
+          <li><strong>Drafting in the client's voice.</strong> Emails, newsletters and support replies that need light edits instead of rewrites. (See <a href="/blog/how-to-use-ai-without-sounding-like-ai">how to use AI without sounding like AI</a>.)</li>
+          <li><strong>Working from long documents.</strong> Turning a long call transcript into an SOP, or a policy manual into answers for the help desk. (See <a href="/blog/how-to-write-sops-with-ai">how to write SOPs with AI</a>.)</li>
+          <li><strong>Weekly reports and status updates.</strong> Paste the numbers or the task list, and get back a summary the client can read in a minute.</li>
+          <li><strong>Connected routines.</strong> Where the client's email, calendar or drive is supported, a scheduled routine can sort, summarize and draft before you start your day. Always check the client's apps are supported, and keep a human check before anything goes out.</li>
+        </ol>
+        <p>Each of the <a href="/kits">VA client kits</a> includes the instructions to set these up in either tool, step by step.</p>
+
+        <h2>Can ChatGPT replace a virtual assistant?</h2>
+        <p>No, but it changes what a virtual assistant is paid for. ChatGPT (or Claude) can do many single tasks a VA used to do by hand. What it can't do on its own is know the business, decide what matters, take responsibility and follow through across tools and people. Business owners who try to &ldquo;just use ChatGPT&rdquo; usually find they still need someone to run it.</p>
+        <div class="table-wrap">
+        <table class="prompt-table">
+          <thead><tr><th>Task</th><th>ChatGPT or Claude alone</th><th>A VA using AI</th></tr></thead>
+          <tbody>
+            <tr><td>Draft an email reply</td><td>Yes, if someone gives it the context</td><td>Knows the context, checks the facts, sends it at the right time</td></tr>
+            <tr><td>Summarize a meeting</td><td>Yes, from a transcript</td><td>Turns it into tasks with owners and chases them</td></tr>
+            <tr><td>Sort the inbox</td><td>Partly, where connected</td><td>Decides what's urgent for this client and handles the exceptions</td></tr>
+            <tr><td>Book travel or events</td><td>Researches options</td><td>Books, handles changes and keeps everyone informed</td></tr>
+            <tr><td>Keep a project on track</td><td>No</td><td>Yes: weekly review, nudges and status updates</td></tr>
+            <tr><td>Be accountable when something goes wrong</td><td>No</td><td>Yes</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>So the question for a VA isn't &ldquo;ChatGPT vs. virtual assistant.&rdquo; It's whether you're the VA who runs the AI. That's the case for <a href="/blog/how-to-become-an-ai-virtual-assistant">becoming an AI virtual assistant</a>, and the services clients pay for are in <a href="/blog/ai-services-virtual-assistants-can-sell">10 AI services virtual assistants can sell</a>.</p>
 
         <h2>How do you decide in one hour?</h2>
         <p>Take one real task you do every week, with private details removed, and run it through both. Use this prompt in each:</p>
@@ -173,6 +202,14 @@
           <details>
             <summary>Which AI tool should I learn first as a new AI VA?</summary>
             <p>Whichever your current clients use. If they don't use either, run one real weekly task through both for an hour and pick the one whose output you'd send with the fewest edits, then stick with it for at least three months.</p>
+          </details>
+          <details>
+            <summary>Can ChatGPT replace a virtual assistant?</summary>
+            <p>Not fully. ChatGPT and Claude can draft, summarize, research and sort, but they don't know the business, decide priorities, follow through with people or take responsibility. Most business owners who try AI on its own still need someone to run it, which is why VAs who use AI well are in demand.</p>
+          </details>
+          <details>
+            <summary>Is Claude good for virtual assistants?</summary>
+            <p>Yes. Claude is well suited to VA work that involves writing in a client's voice, following long standing instructions and working from long documents such as transcripts, manuals and FAQs. Set up one project per client with instructions and reference files, and check its output before anything reaches the client.</p>
           </details>
         </div>
 
